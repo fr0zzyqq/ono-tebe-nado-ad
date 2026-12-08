@@ -1,6 +1,6 @@
 .header {
   display: grid;
-  grid-template-columns: 1fr 148px 1fr;
+  grid-template-columns: 1fr 136px 1fr;
   align-items: center;
   padding: 92px 50px 96px;
 }
@@ -123,7 +123,8 @@
 
 .bet-button {
   flex: none;
-  padding: 12px 32px;
+  padding: 12px 31px;
+  line-height: 25px;
   border: 1px solid currentColor;
   color: inherit;
   background: transparent;
@@ -240,6 +241,10 @@
   align-items: start;
   gap: 24px;
   margin: 180px 50px 82px;
+}
+
+.footer__address {
+  max-inline-size: 246px;
 }
 
 .footer__menu {
